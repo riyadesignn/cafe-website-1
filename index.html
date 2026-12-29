@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Fern Cafe</title>
+<meta name="description" content="Little Fern Cafe: a neighbourhood cafe open from 7 am on weekdays. Morning menu, opening hours and address.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Karla:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eeeade;--card:#f8f6ee;--ink:#38332a;--soft:#6b6355;--line:#d8d1bf;--green:#4f6646;--on-green:#f8f6ee;--clay:#b08a68;--head:#96704e;--sand:#e3dbc7;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#22211c;--card:#2b2a24;--ink:#ece7da;--soft:#b5ae9d;--line:#423f35;--green:#a9c096;--on-green:#1f2a1a;--clay:#c29c7a;--head:#c29c7a;--sand:#35322a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#22211c;--card:#2b2a24;--ink:#ece7da;--soft:#b5ae9d;--line:#423f35;--green:#a9c096;--on-green:#1f2a1a;--clay:#c29c7a;--head:#c29c7a;--sand:#35322a;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Karla,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+a{color:var(--green)} a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:28px;font-size:.95rem}
+nav .mark{font:italic 400 1.25rem Fraunces,Georgia,serif}
+nav a{text-decoration:none;margin-left:24px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding-top:96px;padding-bottom:112px}
+h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:-.02em}
+h1{color:var(--head)}
+h1 em{display:block}
+.lede{font-size:1.2rem;color:var(--soft);max-width:30em;margin:24px 0 32px}
+.btn{display:inline-block;background:var(--green);color:var(--on-green);text-decoration:none;font-weight:700;padding:14px 28px;border-radius:99px}
+.hours{background:var(--card);border-radius:220px 220px 20px 20px;padding:40px 32px 32px;text-align:center}
+.hours svg{width:130px;height:auto;margin-bottom:12px}
+.hours h2{font-size:1.5rem;margin-bottom:16px}
+.hours dl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:12px 0;text-align:left;font-variant-numeric:tabular-nums}
+.hours dt{color:var(--soft)} .hours dd{font-weight:700}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:48px;padding-top:56px;padding-bottom:72px}.hours{border-radius:160px 160px 20px 20px;padding-left:24px;padding-right:24px}}
+</style>
+<header>
+<nav class="wrap" aria-label="Main"><span class="mark">Little Fern</span><span><a href="#menu">Menu</a><a href="#visit">Find us</a></span></nav>
+<div class="wrap hero">
+  <div>
+    <h1>Little Fern Cafe<em>Slow down, just a little.</em></h1>
+    <p class="lede">Your corner table before work. Fresh coffee, warm bread and a quiet half hour, open from 7 on weekdays.</p>
+    <a class="btn" href="#menu">See the morning menu</a>
+  </div>
+  <aside class="hours">
+    <svg viewBox="0 0 120 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="3">
+<path d="M37 34h46l-6 58a4 4 0 0 1-4 4H47a4 4 0 0 1-4-4z" fill="var(--sand)" stroke="var(--green)"></path>
+<path d="M39 34c0-13 9-20 21-20s21 7 21 20" stroke="var(--green)"></path>
+<path d="M32 34h56" stroke="var(--green)"></path>
+<path d="M61 76L73 4" stroke="var(--clay)" stroke-width="6"></path>
+<g fill="var(--ink)"><circle cx="50" cy="88" r="4"></circle><circle cx="60" cy="89" r="4"></circle><circle cx="70" cy="88" r="4"></circle><circle cx="55" cy="80" r="4"></circle><circle cx="67" cy="79" r="4"></circle></g>
+</svg>
+    <h2>Opening hours</h2>
+    <dl>
+      <div><dt>Monday to Friday</dt><dd>7:00 am – 3:00 pm</dd></div>
+      <div><dt>Saturday, Sunday</dt><dd>8:00 am – 2:00 pm</dd></div>
+    </dl>
+  </aside>
+</div>
+</header>
+
+<main>
+<style>
+.menu{padding-top:96px;padding-bottom:112px;border-top:1px solid var(--line)}
+.menu h2{font-size:clamp(2.2rem,5vw,3.2rem)}
+.menu .intro{color:var(--soft);margin:12px 0 48px;max-width:34em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.grid li{background:var(--card);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:10px}
+.grid h3{font-size:1.45rem}
+.grid p{color:var(--soft)}
+.grid .price{margin-top:auto;padding-top:14px;color:var(--green);font-weight:700;font-variant-numeric:tabular-nums}
+.grid .feature{background:var(--green);color:var(--on-green)}
+.grid .feature p,.grid .feature .price{color:var(--on-green)}
+.note{font-size:.9rem;color:var(--soft);margin-top:24px}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:580px){.grid{grid-template-columns:1fr}.menu{padding-top:64px;padding-bottom:72px}}
+</style>
+<section class="wrap menu" id="menu">
+  <h2>On the morning menu</h2>
+  <p class="intro">Simple things, made well. Ready quickly if you have a train to catch, and happy to wait if you don't.</p>
+  <ul class="grid">
+    <li class="feature"><h3>Early bird set</h3><p>Any coffee with sourdough toast and jam. Weekdays before 9 am.</p><span class="price">$8.50</span></li>
+    <li><h3>Flat white</h3><p>A double shot with silky milk. Oat and soy are welcome.</p><span class="price">$5.00</span></li>
+    <li><h3>Pot of tea</h3><p>Breakfast, jasmine or fresh mint, with a top-up of hot water.</p><span class="price">$4.50</span></li>
+    <li><h3>Eggs on sourdough</h3><p>Soft scrambled eggs, chives and buttered toast.</p><span class="price">$11.00</span></li>
+    <li><h3>Porridge bowl</h3><p>Slow-cooked oats, banana, toasted nuts and honey.</p><span class="price">$8.00</span></li>
+    <li><h3>Morning bake</h3><p>Whatever came out of the oven today. Ask at the counter.</p><span class="price">$4.00</span></li>
+  </ul>
+  <p class="note">Sample menu and prices. Please tell us about any allergies before you order.</p>
+</section>
+</main>
+
+<style>
+footer{background:var(--sand);padding:80px 0 40px}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+footer h2{font-size:1.4rem;margin-bottom:12px}
+footer address{font-style:normal}
+.small{margin-top:56px;font-size:.88rem;color:var(--soft)}
+@media (max-width:700px){.foot{grid-template-columns:1fr}footer{padding-top:56px}}
+</style>
+<footer id="visit">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>Find us</h2><address>Little Fern Cafe<br>12 Example Lane<br>Your Neighbourhood 000000</address></div>
+      <div><h2>Weekday mornings</h2><p>Doors open at 7:00 am, Monday to Friday. Pop in on your way to the train, school or work.</p></div>
+      <div><h2>Say hello</h2><p>0000 0000<br>hello@example.com</p></div>
+    </div>
+    <p class="small">Sample site. Name, address, hours, menu and contact details are placeholders.</p>
+  </div>
+</footer>
+</body>
+</html>
